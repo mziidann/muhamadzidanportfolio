@@ -25,18 +25,18 @@
    */
   const HERO_COPY = {
     id: {
-      portfolioTitle: "Portfolio Muhamad Rusqi Zidan",
+      portfolioTitle: "Muhamad Rusqi Zidan",
       eyebrow:
-        "Producer, Creative Director, Line Producer, Videographer, Video Editor, Production Assistant, Filmmaker",
+        "Producer, Creative Director, Line Producer, Videographer, Video Editor, AI Video Editor, Production Assistant, Filmmaker",
       headlineBefore: "Visual yang dirancang untuk membangun ",
       headlineAccent: "kepercayaan audiens.",
       subtitle:
         "Produksi video dan konten komersial, konten YouTube, podcast, video musik, video editing, color grading, dan film pendek",
     },
     en: {
-      portfolioTitle: "Portfolio Muhamad Rusqi Zidan",
+      portfolioTitle: "Muhamad Rusqi Zidan",
       eyebrow:
-        "Producer, Creative Director, Line Producer, Videographer, Video Editor, Production Assistant, Filmmaker",
+        "Producer, Creative Director, Line Producer, Videographer, Video Editor, AI Video Editor, Production Assistant, Filmmaker",
       headlineBefore: "Visuals built to earn your ",
       headlineAccent: "audience's trust.",
       subtitle:
@@ -51,314 +51,498 @@
    */
   const VERTICAL_WORKS = [
     {
-      title: "Instagram Reel Project #01",
-      autoTitle: true,
+      id: "Y26ZSPdP41g",
+      title: "Starlead Maison Podcast (Eps. 1)",
       platform: "instagram",
       orientation: "vertical",
       aspectRatio: "9:16",
+      channelName: "Starlead Maison",
+      category: "Podcast & YouTube",
+      role: "Videographer & Video Editor",
+      duration: "02:27",
+      sortDate: "2026-12-01",
+      displayDate: "December 2026",
+      embedUrl: "https://www.youtube.com/embed/Y26ZSPdP41g",
+      url: "https://www.instagram.com/starlead.maison/",
+      thumbnail: "https://i.ytimg.com/vi/Y26ZSPdP41g/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/Y26ZSPdP41g/hqdefault.jpg",
+    },
+    {
+      id: "zvPpFuWBbp8",
+      title: "\"Awas Ada Gempa\" | Content BMKG",
+      platform: "instagram",
+      orientation: "vertical",
+      aspectRatio: "9:16",
+      channelName: "BMKG",
       role: "Video Editor",
+      sortDate: "2024-11-29",
+      displayDate: "Jumat, 29 November 2024",
+      embedUrl: "https://www.youtube.com/embed/zvPpFuWBbp8",
       url: "https://www.instagram.com/p/DC84hCiK6tj/",
-      thumbnail: INSTAGRAM_LOCAL_COVER,
+      thumbnail: "https://i.ytimg.com/vi/zvPpFuWBbp8/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/zvPpFuWBbp8/hqdefault.jpg",
     },
     {
-      title: "Instagram Reel Project #02",
-      autoTitle: true,
+      id: "RkT0IXSu3-4",
+      title: "Review Aplikasi BMKG | Content BMKG",
       platform: "instagram",
       orientation: "vertical",
       aspectRatio: "9:16",
+      channelName: "BMKG",
       role: "Video Editor",
+      sortDate: "2024-12-12",
+      displayDate: "Kamis, 12 Desember 2024",
+      embedUrl: "https://www.youtube.com/embed/RkT0IXSu3-4",
       url: "https://www.instagram.com/p/DDeTv1HK7VT/",
-      thumbnail: INSTAGRAM_LOCAL_COVER,
+      thumbnail: "https://i.ytimg.com/vi/RkT0IXSu3-4/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/RkT0IXSu3-4/hqdefault.jpg",
     },
     {
-      title: "Instagram Reel Project #03",
-      autoTitle: true,
+      id: "fdGONhYg5wI",
+      title: "BMKG App Promotional Content (2) | BMKG Content",
       platform: "instagram",
       orientation: "vertical",
       aspectRatio: "9:16",
+      channelName: "BMKG",
       role: "Video Editor",
+      sortDate: "2024-12-09",
+      displayDate: "Senin, 9 Desember 2024",
+      embedUrl: "https://www.youtube.com/embed/fdGONhYg5wI",
       url: "https://www.instagram.com/p/DDXB9mzBzzz/",
-      thumbnail: INSTAGRAM_LOCAL_COVER,
+      thumbnail: "https://i.ytimg.com/vi/fdGONhYg5wI/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/fdGONhYg5wI/hqdefault.jpg",
     },
     {
-      title: "Prospace Official — Vertical Reel #01",
-      autoTitle: true,
+      id: "7KYRPDMCy6g",
+      title: "Executive Desk | Prospace Official TikTok Content",
       platform: "tiktok",
       orientation: "vertical",
       aspectRatio: "9:16",
-      channelName: "Prospace | Office Furniture",
+      channelName: "Prospace Office Furniture",
       category: "Commercial",
       role: "Videographer & Video Editor",
+      sortDate: "2026-12-23",
+      displayDate: "23 Desember 2026",
+      embedUrl: "https://www.youtube.com/embed/7KYRPDMCy6g",
+      url: "https://www.tiktok.com/@prospace.official/video/7722442726603492629?_r=1&_t=ZS-9CYROwpJlEF",
+      thumbnail: "https://i.ytimg.com/vi/7KYRPDMCy6g/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/7KYRPDMCy6g/hqdefault.jpg",
+    },
+    {
+      id: "petJt0UjTmM",
+      title: "Workstation for Open Co-Working Space | Prospace Official TikTok Content",
+      platform: "tiktok",
+      orientation: "vertical",
+      aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Videographer & Video Editor",
+      sortDate: "2026-12-17",
+      displayDate: "17 Desember 2026",
+      embedUrl: "https://www.youtube.com/embed/petJt0UjTmM",
+      url: "https://www.tiktok.com/@prospace.official/video/7720215792163327252?_r=1&_t=ZS-9CYRbg62Eja",
+      thumbnail: "https://i.ytimg.com/vi/petJt0UjTmM/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/petJt0UjTmM/hqdefault.jpg",
+    },
+    {
+      id: "zI9FWxzbBRY",
+      title: "Ergonomic Office Chair for Daily Comfort | Prospace Official TikTok Content",
+      platform: "tiktok",
+      orientation: "vertical",
+      aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Videographer & Video Editor",
+      sortDate: "2026-12-15",
+      displayDate: "15 Desember 2026",
+      embedUrl: "https://www.youtube.com/embed/zI9FWxzbBRY",
+      url: "https://www.tiktok.com/@prospace.official/video/7722079608052649236?_r=1&_t=ZS-9CYRQuh8MDQ",
+      thumbnail: "https://i.ytimg.com/vi/zI9FWxzbBRY/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/zI9FWxzbBRY/hqdefault.jpg",
+    },
+    {
+      id: "4Vns-eXAvrE",
+      title: "Client Testimony: Office Build, Interior Design & Furniture | Prospace Official TikTok Content",
+      platform: "tiktok",
+      orientation: "vertical",
+      aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Videographer & Video Editor",
+      sortDate: "2026-12-13",
+      displayDate: "13 Desember 2026",
+      embedUrl: "https://www.youtube.com/embed/4Vns-eXAvrE",
+      url: "https://www.tiktok.com/@prospace.official/video/7720214912567381300?_r=1&_t=ZS-9CYRgMNR3bk",
+      thumbnail: "https://i.ytimg.com/vi/4Vns-eXAvrE/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/4Vns-eXAvrE/hqdefault.jpg",
+    },
+    {
+      id: "Azg4vw4AWUk",
+      title: "New Prospace Ergonomic Chair | Prospace Official TikTok Content",
+      platform: "tiktok",
+      orientation: "vertical",
+      aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Videographer & Video Editor",
+      sortDate: "2026-12-10",
+      displayDate: "10 Desember 2026",
+      embedUrl: "https://www.youtube.com/embed/Azg4vw4AWUk",
+      url: "https://www.tiktok.com/@prospace.official/video/7722078550509079829?_r=1&_t=ZS-9CYRZWMQPJv",
+      thumbnail: "https://i.ytimg.com/vi/Azg4vw4AWUk/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/Azg4vw4AWUk/hqdefault.jpg",
+    },
+    {
+      id: "KHmoqTBpfW8",
+      title: "Ergonomic Office Chair as a Key to Productivity | Prospace Official TikTok Content",
+      platform: "tiktok",
+      orientation: "vertical",
+      aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Videographer & Video Editor",
+      sortDate: "2026-12-09",
+      displayDate: "9 Desember 2026",
+      embedUrl: "https://www.youtube.com/embed/KHmoqTBpfW8",
+      url: "https://www.tiktok.com/@prospace.official/video/7717586890743942420?_r=1&_t=ZS-9CYRkLcupog",
+      thumbnail: "https://i.ytimg.com/vi/KHmoqTBpfW8/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/KHmoqTBpfW8/hqdefault.jpg",
+    },
+    {
+      id: "KUy7gioA00c",
+      title: "Office Chairs with Different Characters | Prospace Official TikTok Content",
+      platform: "tiktok",
+      orientation: "vertical",
+      aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Videographer & Video Editor",
+      sortDate: "2026-12-08",
+      displayDate: "8 Desember 2026",
+      embedUrl: "https://www.youtube.com/embed/KUy7gioA00c",
+      url: "https://www.tiktok.com/@prospace.official/video/7716884801751485716?_r=1&_t=ZS-9CYRmrsnn6O",
+      thumbnail: "https://i.ytimg.com/vi/KUy7gioA00c/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/KUy7gioA00c/hqdefault.jpg",
+    },
+    {
+      id: "WqFHtKCW3-4",
+      title: "Your Trusted Partner of One-Stop Office Solution | Prospace Official TikTok Content",
+      platform: "tiktok",
+      orientation: "vertical",
+      aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Videographer & Video Editor",
+      sortDate: "2026-11-10",
+      displayDate: "November 10, 2026",
+      embedUrl: "https://www.youtube.com/embed/WqFHtKCW3-4",
       url: "https://www.tiktok.com/@prospace.official/video/7706488650691022100",
-      thumbnail: "",
+      thumbnail: "https://i.ytimg.com/vi/WqFHtKCW3-4/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/WqFHtKCW3-4/hqdefault.jpg",
     },
     {
-      title: "Prospace Official — Vertical Reel #02",
-      autoTitle: true,
+      id: "dv2anmO-J4Y",
+      title: "Meja Direktur Bentuk L yang Sesuai Feng Shui | Prospace Official TikTok Content",
       platform: "tiktok",
       orientation: "vertical",
       aspectRatio: "9:16",
-      channelName: "Prospace | Office Furniture",
+      channelName: "Prospace Office Furniture",
       category: "Commercial",
       role: "Videographer & Video Editor",
-      url: "https://www.tiktok.com/@prospace.official/video/7634503967778671892?is_from_webapp=1&sender_device=pc",
-      thumbnail: "",
+      sortDate: "2026-04-30",
+      displayDate: "April 30, 2026",
+      embedUrl: "https://www.youtube.com/embed/dv2anmO-J4Y",
+      url: "https://www.tiktok.com/@prospace.official/video/7634503967778671892?is_from_webapp=1",
+      thumbnail: "https://i.ytimg.com/vi/dv2anmO-J4Y/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/dv2anmO-J4Y/hqdefault.jpg",
     },
     {
-      title: "Prospace Official — Vertical Reel #03",
-      autoTitle: true,
+      id: "GilB3swKXGs",
+      title: "Play Mahjong bersama Pelari Kalcer Kak MuchIsack di Prospace | Prospace Official TikTok Content",
       platform: "tiktok",
       orientation: "vertical",
       aspectRatio: "9:16",
-      channelName: "Prospace | Office Furniture",
+      channelName: "Prospace Office Furniture",
       category: "Commercial",
       role: "Videographer & Video Editor",
-      url: "https://www.tiktok.com/@prospace.official/video/7706108693833665813?is_from_webapp=1&sender_device=pc",
-      thumbnail: "",
+      sortDate: "2026-11-09",
+      displayDate: "November 9, 2026",
+      embedUrl: "https://www.youtube.com/embed/GilB3swKXGs",
+      url: "https://www.tiktok.com/@prospace.official/video/7706108693833665813?is_from_webapp=1",
+      thumbnail: "https://i.ytimg.com/vi/GilB3swKXGs/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/GilB3swKXGs/hqdefault.jpg",
     },
     {
-      title: "Instagram Reel Project #04",
-      autoTitle: true,
+      id: "kRIzNQnBzz4",
+      title: "Prospace Furniture Product Showcase #1",
       platform: "instagram",
       orientation: "vertical",
       aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
       role: "Videographer & Video Editor",
+      sortDate: "2026-11-09",
+      displayDate: "Senin, 9 November 2026",
+      embedUrl: "https://www.youtube.com/embed/kRIzNQnBzz4",
       url: "https://www.instagram.com/reels/DfhEYXxDSlX/",
-      thumbnail: INSTAGRAM_LOCAL_COVER,
+      thumbnail: "https://i.ytimg.com/vi/kRIzNQnBzz4/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/kRIzNQnBzz4/hqdefault.jpg",
     },
     {
-      title: "Silvia Starlead — Vertical Reel #01",
-      autoTitle: true,
+      id: "ldO7cd3k6t0",
+      title: "Not Just Lower Cost | Silvia He (Prospace) TikTok Content",
       platform: "tiktok",
       orientation: "vertical",
       aspectRatio: "9:16",
-      channelName: "@silviastarlead.id",
+      channelName: "Prospace Office Furniture",
       category: "Commercial",
       role: "Videographer & Video Editor",
-      url: "https://www.tiktok.com/@silviastarlead.id/video/7648561039851752725?is_from_webapp=1&sender_device=pc",
-      thumbnail: "",
+      sortDate: "2026-06-07",
+      displayDate: "June 7, 2026",
+      embedUrl: "https://www.youtube.com/embed/ldO7cd3k6t0",
+      url: "https://www.tiktok.com/@silviastarlead.id/video/7648561039851752725?is_from_webapp=1",
+      thumbnail: "https://i.ytimg.com/vi/ldO7cd3k6t0/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/ldO7cd3k6t0/hqdefault.jpg",
     },
     {
-      title: "Silvia Starlead — Vertical Reel #02",
-      autoTitle: true,
+      id: "Ol-CM2RHMnE",
+      title: "Ryu Kintaro at Prospace Showroom | Silvia He (Prospace) TikTok Content",
       platform: "tiktok",
       orientation: "vertical",
       aspectRatio: "9:16",
-      channelName: "@silviastarlead.id",
+      channelName: "Prospace Office Furniture",
       category: "Commercial",
       role: "Videographer & Video Editor",
-      url: "https://www.tiktok.com/@silviastarlead.id/video/7651082928297921812?is_from_webapp=1&sender_device=pc",
-      thumbnail: "",
+      sortDate: "2026-06-14",
+      displayDate: "June 14, 2026",
+      embedUrl: "https://www.youtube.com/embed/Ol-CM2RHMnE",
+      url: "https://www.tiktok.com/@silviastarlead.id/video/7651082928297921812?is_from_webapp=1",
+      thumbnail: "https://i.ytimg.com/vi/Ol-CM2RHMnE/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/Ol-CM2RHMnE/hqdefault.jpg",
     },
     {
-      title: "Instagram Reel Project #05",
-      autoTitle: true,
+      id: "QAYMamVbcjY",
+      title: "Prospace Showroom & Promo | Collaboration Reel",
       platform: "instagram",
       orientation: "vertical",
       aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
       role: "Videographer & Video Editor",
+      sortDate: "2026-06-05",
+      displayDate: "Jumat, 5 Juni 2026",
+      embedUrl: "https://www.youtube.com/embed/QAYMamVbcjY",
       url: "https://www.instagram.com/reels/DZMzffGhuyj/",
-      thumbnail: INSTAGRAM_LOCAL_COVER,
+      thumbnail: "https://i.ytimg.com/vi/QAYMamVbcjY/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/QAYMamVbcjY/hqdefault.jpg",
     },
     {
-      title: "TikTok Project #01",
-      autoTitle: true,
-      platform: "tiktok",
-      orientation: "vertical",
-      aspectRatio: "9:16",
-      role: "Videographer & Video Editor",
-      url: "https://vt.tiktok.com/ZSt8DVG5f/",
-      thumbnail: "",
-    },
-    {
-      title: "TikTok Project #02",
-      autoTitle: true,
-      platform: "tiktok",
-      orientation: "vertical",
-      aspectRatio: "9:16",
-      role: "Videographer & Video Editor",
-      url: "https://vt.tiktok.com/ZSt8Da32G/",
-      thumbnail: "",
-    },
-    {
-      title: "TikTok Project #03",
-      autoTitle: true,
-      platform: "tiktok",
-      orientation: "vertical",
-      aspectRatio: "9:16",
-      role: "Videographer & Video Editor",
-      url: "https://vt.tiktok.com/ZSt8DAkBH/",
-      thumbnail: "",
-    },
-    {
-      title: "TikTok Project #04",
-      autoTitle: true,
-      platform: "tiktok",
-      orientation: "vertical",
-      aspectRatio: "9:16",
-      role: "Videographer & Video Editor",
-      url: "https://vt.tiktok.com/ZSt8DgRCT/",
-      thumbnail: "",
-    },
-    {
-      title: "TikTok Project #05",
-      autoTitle: true,
-      platform: "tiktok",
-      orientation: "vertical",
-      aspectRatio: "9:16",
-      role: "Videographer & Video Editor",
-      url: "https://vt.tiktok.com/ZSt8UdwVm/",
-      thumbnail: "",
-    },
-    {
-      title: "TikTok Project #06",
-      autoTitle: true,
-      platform: "tiktok",
-      orientation: "vertical",
-      aspectRatio: "9:16",
-      role: "Videographer & Video Editor",
-      url: "https://vt.tiktok.com/ZSt8DsuKP/",
-      thumbnail: "",
-    },
-    {
-      title: "TikTok Project #07",
-      autoTitle: true,
-      platform: "tiktok",
-      orientation: "vertical",
-      aspectRatio: "9:16",
-      role: "Videographer & Video Editor",
-      url: "https://vt.tiktok.com/ZSt8DES7n/",
-      thumbnail: "",
-    },
-    {
-      title: "Instagram Reel Project #06",
-      autoTitle: true,
+      id: "oJnzmMCqKEs",
+      title: "Konten Jualan Itu Nggak Salah, Tapi Jangan Tiap Hari \"Diskon!\" | Anko Creative Content",
       platform: "instagram",
       orientation: "vertical",
       aspectRatio: "9:16",
-      role: "Creative Director, Videographer & Video Editor",
+      channelName: "Anko Creative",
+      category: "Commercial",
+      role: "Creative Director & Producer",
+      sortDate: "2025-09-01",
+      displayDate: "September 1, 2025",
+      embedUrl: "https://www.youtube.com/embed/oJnzmMCqKEs",
       url: "https://www.instagram.com/p/DOD2lTtklUN/",
-      thumbnail: INSTAGRAM_LOCAL_COVER,
+      thumbnail: "https://i.ytimg.com/vi/oJnzmMCqKEs/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/oJnzmMCqKEs/hqdefault.jpg",
     },
     {
-      title: "Instagram Reel Project #07",
-      autoTitle: true,
+      id: "8Kk06hQq-gI",
+      title: "Foto Product Profesional Itu Gak Harus Mahal | Anko Creative Content",
       platform: "instagram",
       orientation: "vertical",
       aspectRatio: "9:16",
-      role: "Creative Director, Videographer & Video Editor",
-      url: "https://www.instagram.com/reel/DRKIZwoElbo/",
-      thumbnail: INSTAGRAM_LOCAL_COVER,
+      channelName: "Anko Creative",
+      category: "Commercial",
+      role: "Creative Director & Producer",
+      sortDate: "2025-11-17",
+      displayDate: "November 17, 2025",
+      embedUrl: "https://www.youtube.com/embed/8Kk06hQq-gI",
+      url: "https://www.instagram.com/reels/DRKIZwoElbo/",
+      thumbnail: "https://i.ytimg.com/vi/8Kk06hQq-gI/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/8Kk06hQq-gI/hqdefault.jpg",
     },
     {
-      title: "Instagram Reel Project #08",
-      autoTitle: true,
+      id: "jT2MBBJ8pPE",
+      title: "Draft to Result (Vertical Series Anko) | Anko Creative Content",
       platform: "instagram",
       orientation: "vertical",
       aspectRatio: "9:16",
-      role: "Creative Director, Videographer & Video Editor",
-      url: "https://www.instagram.com/reel/Dap5exNSOuk/",
-      thumbnail: INSTAGRAM_LOCAL_COVER,
+      channelName: "Anko Creative",
+      category: "Commercial",
+      role: "Creative Director & Producer",
+      sortDate: "2026-07-11",
+      displayDate: "July 11, 2026",
+      embedUrl: "https://www.youtube.com/embed/jT2MBBJ8pPE",
+      url: "https://www.instagram.com/reels/Dap5exNSOuk/",
+      thumbnail: "https://i.ytimg.com/vi/jT2MBBJ8pPE/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/jT2MBBJ8pPE/hqdefault.jpg",
     },
     {
-      title: "Instagram Reel Project #09",
-      autoTitle: true,
+      id: "z_fTg-clqtQ",
+      title: "Anko Vertical Series #1 | Anko Creative Content",
       platform: "instagram",
       orientation: "vertical",
       aspectRatio: "9:16",
-      role: "Creative Director, Videographer & Video Editor",
-      url: "https://www.instagram.com/reel/DaVF75Ayq9k/",
-      thumbnail: INSTAGRAM_LOCAL_COVER,
+      channelName: "Anko Creative",
+      category: "Commercial",
+      role: "Creative Director & Producer",
+      sortDate: "2026-07-03",
+      displayDate: "July 3, 2026",
+      embedUrl: "https://www.youtube.com/embed/z_fTg-clqtQ",
+      url: "https://www.instagram.com/reels/DaVF75Ayq9k/",
+      thumbnail: "https://i.ytimg.com/vi/z_fTg-clqtQ/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/z_fTg-clqtQ/hqdefault.jpg",
     },
     {
-      title: "Instagram Reel Project #10",
-      autoTitle: true,
+      id: "ZDYUVNsj1QE",
+      title: "Anko Series #2 | Anko Creative Content",
       platform: "instagram",
       orientation: "vertical",
       aspectRatio: "9:16",
-      role: "Creative Director, Videographer & Video Editor",
-      url: "https://www.instagram.com/reel/DaXoME2SXpA/",
-      thumbnail: INSTAGRAM_LOCAL_COVER,
+      channelName: "Anko Creative",
+      category: "Commercial",
+      role: "Creative Director & Producer",
+      sortDate: "2026-07-04",
+      displayDate: "July 4, 2026",
+      embedUrl: "https://www.youtube.com/embed/ZDYUVNsj1QE",
+      url: "https://www.instagram.com/reels/DaXoME2SXpA/",
+      thumbnail: "https://i.ytimg.com/vi/ZDYUVNsj1QE/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/ZDYUVNsj1QE/hqdefault.jpg",
     },
     {
-      title: "Instagram Reel Project #11",
-      autoTitle: true,
+      id: "ePViMbYXOq4",
+      title: "Anko Series #3 | Anko Creative Content",
       platform: "instagram",
       orientation: "vertical",
       aspectRatio: "9:16",
-      role: "Creative Director, Videographer & Video Editor",
-      url: "https://www.instagram.com/reel/DaaPfCGygC4/",
-      thumbnail: INSTAGRAM_LOCAL_COVER,
+      channelName: "Anko Creative",
+      category: "Commercial",
+      role: "Creative Director & Producer",
+      sortDate: "2026-07-05",
+      displayDate: "July 5, 2026",
+      embedUrl: "https://www.youtube.com/embed/ePViMbYXOq4",
+      url: "https://www.instagram.com/reels/DaaPfCGygC4/",
+      thumbnail: "https://i.ytimg.com/vi/ePViMbYXOq4/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/ePViMbYXOq4/hqdefault.jpg",
     },
     {
-      title: "Instagram Reel Project #12",
-      autoTitle: true,
+      id: "Wd_DonxPvnM",
+      title: "Dibilang Senyamannya | Anko Creative Content",
       platform: "instagram",
       orientation: "vertical",
       aspectRatio: "9:16",
-      role: "Creative Director, Videographer & Video Editor",
-      url: "https://www.instagram.com/reel/DaFqw1ZTHxj/",
-      thumbnail: INSTAGRAM_LOCAL_COVER,
+      channelName: "Anko Creative",
+      category: "Commercial",
+      role: "Creative Director & Producer",
+      sortDate: "2026-06-27",
+      displayDate: "June 27, 2026",
+      embedUrl: "https://www.youtube.com/embed/Wd_DonxPvnM",
+      url: "https://www.instagram.com/reels/DaFqw1ZTHxj/",
+      thumbnail: "https://i.ytimg.com/vi/Wd_DonxPvnM/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/Wd_DonxPvnM/hqdefault.jpg",
     },
     {
-      title: "Instagram Reel Project #13",
-      autoTitle: true,
+      id: "iMyeOYW6WIk",
+      title: "Capek Mikir Konten | Anko Creative Content",
       platform: "instagram",
       orientation: "vertical",
       aspectRatio: "9:16",
-      role: "Creative Director, Videographer & Video Editor",
-      url: "https://www.instagram.com/reel/DYhHYhrSTxN/",
-      thumbnail: INSTAGRAM_LOCAL_COVER,
+      channelName: "Anko Creative",
+      category: "Commercial",
+      role: "Creative Director & Producer",
+      sortDate: "2026-05-19",
+      displayDate: "May 19, 2026",
+      embedUrl: "https://www.youtube.com/embed/iMyeOYW6WIk",
+      url: "https://www.instagram.com/reels/DYhHYhrSTxN/",
+      thumbnail: "https://i.ytimg.com/vi/iMyeOYW6WIk/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/iMyeOYW6WIk/hqdefault.jpg",
     },
     {
-      title: "Instagram Reel Project #14",
-      autoTitle: true,
+      id: "QIyjCMBGt_I",
+      title: "Apalagi? | Anko Creative Content",
       platform: "instagram",
       orientation: "vertical",
       aspectRatio: "9:16",
-      role: "Creative Director, Videographer & Video Editor",
-      url: "https://www.instagram.com/reel/DXyKhK2SCTr/",
-      thumbnail: INSTAGRAM_LOCAL_COVER,
+      channelName: "Anko Creative",
+      category: "Commercial",
+      role: "Creative Director & Producer",
+      sortDate: "2026-05-01",
+      displayDate: "May 1, 2026",
+      embedUrl: "https://www.youtube.com/embed/QIyjCMBGt_I",
+      url: "https://www.instagram.com/reels/DXyKhK2SCTr/",
+      thumbnail: "https://i.ytimg.com/vi/QIyjCMBGt_I/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/QIyjCMBGt_I/hqdefault.jpg",
     },
     {
-      title: "Instagram Reel Project #15",
-      autoTitle: true,
+      id: "RUv3qe6TW08",
+      title: "Editor Complain | Anko Creative Content",
       platform: "instagram",
       orientation: "vertical",
       aspectRatio: "9:16",
-      role: "Creative Director, Videographer & Video Editor",
-      url: "https://www.instagram.com/reel/DXogRs5EgBX/",
-      thumbnail: INSTAGRAM_LOCAL_COVER,
+      channelName: "Anko Creative",
+      category: "Commercial",
+      role: "Creative Director & Producer",
+      sortDate: "2026-04-27",
+      displayDate: "April 27, 2026",
+      embedUrl: "https://www.youtube.com/embed/RUv3qe6TW08",
+      url: "https://www.instagram.com/reels/DXogRs5EgBX/",
+      thumbnail: "https://i.ytimg.com/vi/RUv3qe6TW08/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/RUv3qe6TW08/hqdefault.jpg",
     },
     {
-      title: "Instagram Reel Project #16",
-      autoTitle: true,
+      id: "YI9xsYVkiqY",
+      title: "Sambat vs Sambat | Anko Creative Content",
       platform: "instagram",
       orientation: "vertical",
       aspectRatio: "9:16",
-      role: "Creative Director, Videographer & Video Editor",
-      url: "https://www.instagram.com/reel/DWOBEVikiWL/",
-      thumbnail: INSTAGRAM_LOCAL_COVER,
+      channelName: "Anko Creative",
+      category: "Commercial",
+      role: "Creative Director & Producer",
+      sortDate: "2026-03-23",
+      displayDate: "March 23, 2026",
+      embedUrl: "https://www.youtube.com/embed/YI9xsYVkiqY",
+      url: "https://www.instagram.com/reels/DWOBEVikiWL/",
+      thumbnail: "https://i.ytimg.com/vi/YI9xsYVkiqY/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/YI9xsYVkiqY/hqdefault.jpg",
     },
     {
-      title: "Instagram Reel Project #17",
-      autoTitle: true,
+      id: "1FeF2IuFgIA",
+      title: "Kenapa Konten Lo Di-skip? | Anko Creative Content",
       platform: "instagram",
       orientation: "vertical",
       aspectRatio: "9:16",
-      role: "Creative Director, Videographer & Video Editor",
-      url: "https://www.instagram.com/reel/DVlDA4kkkzf/",
-      thumbnail: INSTAGRAM_LOCAL_COVER,
+      channelName: "Anko Creative",
+      category: "Commercial",
+      role: "Creative Director & Producer",
+      sortDate: "2026-03-07",
+      displayDate: "March 7, 2026",
+      embedUrl: "https://www.youtube.com/embed/1FeF2IuFgIA",
+      url: "https://www.instagram.com/reels/DVlDA4kkkzf/",
+      thumbnail: "https://i.ytimg.com/vi/1FeF2IuFgIA/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/1FeF2IuFgIA/hqdefault.jpg",
     },
     {
-      title: "Instagram Reel Project #18",
-      autoTitle: true,
+      id: "fHoEIFVgIhM",
+      title: "Calling Anko Creative | Anko Creative Content",
       platform: "instagram",
       orientation: "vertical",
       aspectRatio: "9:16",
-      role: "Creative Director, Videographer & Video Editor",
-      url: "https://www.instagram.com/reel/DVYuKL0ktNP/",
-      thumbnail: INSTAGRAM_LOCAL_COVER,
+      channelName: "Anko Creative",
+      category: "Commercial",
+      role: "Creative Director & Producer",
+      sortDate: "2026-03-02",
+      displayDate: "March 2, 2026",
+      embedUrl: "https://www.youtube.com/embed/fHoEIFVgIhM",
+      url: "https://www.instagram.com/reels/DVYuKL0ktNP/",
+      thumbnail: "https://i.ytimg.com/vi/fHoEIFVgIhM/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/fHoEIFVgIhM/hqdefault.jpg",
     },
   ];
 
@@ -403,15 +587,13 @@
 
     // Hero
     heroBackdropImg: document.getElementById("heroBackdropImg"),
-    heroPreviewImg: document.getElementById("heroPreviewImg"),
     heroPortfolioTitle: document.getElementById("heroPortfolioTitle"),
     heroEyebrow: document.getElementById("heroEyebrow"),
     heroHeadlineBefore: document.getElementById("heroHeadlineBefore"),
     heroHeadlineAccent: document.getElementById("heroHeadlineAccent"),
     heroSubtitle: document.getElementById("heroSubtitle"),
-    heroWatchBtn: document.getElementById("heroWatchBtn"),
     heroShowreelLink: document.getElementById("heroShowreelLink"),
-    heroPreviewCard: document.getElementById("heroPreviewCard"),
+    heroSocials: document.getElementById("heroSocials"),
 
     // Services
     servicesGrid: document.getElementById("servicesGrid"),
@@ -857,7 +1039,9 @@
     els.heroHeadlineAccent.textContent = heroCopy.headlineAccent;
     els.heroSubtitle.textContent = heroCopy.subtitle;
     els.heroShowreelLink.href = DATA.contact.showreelUrl;
-    els.heroPreviewCard.setAttribute("aria-label", `${dict.hero.primaryCta}: Red Valley - Marah`);
+    if (els.heroSocials) {
+      els.heroSocials.setAttribute("aria-label", dict.hero.socialsLabel || "Contact & Social Profiles");
+    }
 
     // Work empty slot copy
     els.verticalEmptyBody.textContent = dict.work.verticalEmptyBody;
@@ -899,6 +1083,103 @@
           <dt>${escapeHtml(fact.label)}</dt>
           <dd>${escapeHtml(fact.value)}</dd>
         </div>
+      `
+      )
+      .join("");
+  }
+
+  function eyeIconSvg(size = 12) {
+    return `<svg viewBox="0 0 24 24" width="${size}" height="${size}" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M2 12s3.8-6.5 10-6.5S22 12 22 12s-3.8 6.5-10 6.5S2 12 2 12Z" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.8"/></svg>`;
+  }
+
+  function socialIconSvg(id, size = 14) {
+    switch (id) {
+      case "whatsapp":
+        return `<svg viewBox="0 0 24 24" width="${size}" height="${size}" fill="none" stroke="currentColor" stroke-width="1.85" aria-hidden="true"><path d="M20 11.5a8.5 8.5 0 0 1-12.4 7.5L4 20l1-3.5A8.5 8.5 0 1 1 20 11.5Z" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.4 9.2c.2-.4.4-.4.6-.4h.5c.2 0 .4.1.5.4l.6 1.4c.1.2 0 .4-.1.6l-.4.5c-.1.1-.2.3-.1.5.4.8 1.1 1.5 1.9 1.9.2.1.4 0 .5-.1l.5-.4c.2-.1.4-.2.6-.1l1.4.6c.3.1.4.3.4.5v.5c0 .2 0 .4-.4.6-.5.3-1.4.5-2.6 0-1.6-.7-3.4-2.5-4.1-4.1-.5-1.2-.3-2.1 0-2.6Z" fill="currentColor" stroke="none"/></svg>`;
+      case "instagram":
+        return `<svg viewBox="0 0 24 24" width="${size}" height="${size}" fill="none" stroke="currentColor" stroke-width="1.85" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg>`;
+      case "linkedin":
+        return `<svg viewBox="0 0 24 24" width="${size}" height="${size}" fill="none" stroke="currentColor" stroke-width="1.85" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5"/><path d="M8 11v5M8 8.2v.1M12 16v-5m0 2c0-1.4 1-2.2 2.2-2.2 1.2 0 1.8.8 1.8 2.2v3" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+      case "showreel":
+        return `<svg viewBox="0 0 24 24" width="${size}" height="${size}" fill="none" stroke="currentColor" stroke-width="1.85" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m10 9.2 5 2.8-5 2.8V9.2Z" fill="currentColor" stroke="none"/></svg>`;
+      case "canva":
+        return `<svg viewBox="0 0 24 24" width="${size}" height="${size}" fill="none" stroke="currentColor" stroke-width="1.85" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M9 9.5v10.5" stroke-linecap="round"/></svg>`;
+      default:
+        return emailIconSvg(size);
+    }
+  }
+
+  function getValidViewsText(item) {
+    // Only allow views on official 16:9 client landscape videos, never on 9:16 or unlisted archives
+    if (!item || item.aspectRatio === "9:16" || item.orientation === "vertical" || item.embedUrl || item.isUnlisted) {
+      return "";
+    }
+    const raw =
+      item.viewsDisplay !== undefined && item.viewsDisplay !== null
+        ? item.viewsDisplay
+        : item.views;
+    if (raw === undefined || raw === null) return "";
+    if (typeof raw === "number") {
+      if (!Number.isFinite(raw) || raw <= 0) return "";
+      return new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 }).format(raw);
+    }
+    const str = String(raw).trim();
+    if (!str || /^(0+|n\/a|na|null|undefined|-)$/i.test(str)) {
+      return "";
+    }
+    return str;
+  }
+
+  function renderHeroSocials() {
+    if (!els.heroSocials) return;
+    const dict = t();
+    const byId = Object.fromEntries(DATA.contact.socials.map((s) => [s.id, s]));
+    const links = [
+      byId.whatsapp && {
+        id: "whatsapp",
+        label: "WhatsApp",
+        url: byId.whatsapp.url,
+        external: true,
+      },
+      {
+        id: "email",
+        label: dict.hero.emailLabel || "Email",
+        url: `mailto:${DATA.contact.email}`,
+        external: false,
+      },
+      byId.instagram && {
+        id: "instagram",
+        label: "Instagram",
+        url: byId.instagram.url,
+        external: true,
+      },
+      byId.linkedin && {
+        id: "linkedin",
+        label: "LinkedIn",
+        url: byId.linkedin.url,
+        external: true,
+      },
+      byId.canva && {
+        id: "canva",
+        label: "Portfolio (Canva)",
+        url: byId.canva.url,
+        external: true,
+      },
+    ].filter(Boolean);
+
+    els.heroSocials.innerHTML = links
+      .map(
+        (item) => `
+        <li>
+          <a
+            class="hero-social-pill"
+            href="${escapeHtml(item.url)}"
+            ${item.external ? 'target="_blank" rel="noopener noreferrer"' : ""}
+          >
+            ${socialIconSvg(item.id, 16)}
+            <span>${escapeHtml(item.label)}</span>
+          </a>
+        </li>
       `
       )
       .join("");
@@ -989,6 +1270,10 @@
     const isCheckRole = video.role === "CHECK_ROLE";
     const roleClass = isCheckRole ? "card-role is-check" : "card-role";
     const roleTitle = isCheckRole ? ` title="${escapeHtml(t().work.roleCheckHint)}"` : "";
+    const viewsText = getValidViewsText(video);
+    const viewsBadgeHtml = viewsText
+      ? `<span class="card-views-badge">${eyeIconSvg(12)}<span>${escapeHtml(viewsText)}</span></span>`
+      : "";
 
     return `
       <button
@@ -1016,7 +1301,10 @@
         <div class="card-body">
           <div class="card-meta-top">
             <span class="card-channel">${escapeHtml(video.channelName)}</span>
-            <span class="card-date">${escapeHtml(video.displayDate)}</span>
+            <span class="card-meta-right">
+              ${viewsBadgeHtml}
+              <span class="card-date">${escapeHtml(video.displayDate)}</span>
+            </span>
           </div>
           <h3 class="card-title">${escapeHtml(video.title)}</h3>
           <div class="card-footer">
@@ -1032,9 +1320,14 @@
     const dict = t();
     const platform = resolveReelPlatform(reel);
     const isInstagram = platform === "instagram";
+    const hasCustomEmbed = Boolean(reel.embedUrl);
 
-    if (isInstagram) {
+    if (isInstagram || hasCustomEmbed) {
       const coverSrc = reel.thumbnail || INSTAGRAM_LOCAL_COVER;
+      const platformBadgeLabel = isInstagram ? "Instagram" : "TikTok";
+      const fallbackAttr = reel.fallbackThumbnail
+        ? ` data-fallback="${escapeHtml(reel.fallbackThumbnail)}" onerror="if(this.dataset.fallback&&this.src!==this.dataset.fallback){this.src=this.dataset.fallback;}"`
+        : "";
       return `
         <article
           class="vertical-work-card is-instagram-card"
@@ -1049,7 +1342,7 @@
           >
             <img
               class="vertical-ig-cover"
-              src="${escapeHtml(coverSrc)}"
+              src="${escapeHtml(coverSrc)}"${fallbackAttr}
               alt="${escapeHtml(reel.title)}"
               loading="lazy"
               decoding="async"
@@ -1060,7 +1353,7 @@
               <div class="vertical-card-top">
                 <span class="platform-chip">
                   <span class="platform-dot" aria-hidden="true"></span>
-                  Instagram
+                  ${escapeHtml(platformBadgeLabel)}
                 </span>
                 <span class="vertical-ratio-badge">9:16</span>
               </div>
@@ -1134,6 +1427,10 @@
     const currentToken = ++verticalRenderToken;
     els.verticalGrid.innerHTML = "";
     els.verticalGrid.innerHTML = filteredVertical.map(renderVerticalCard).join("");
+
+    els.verticalGrid.querySelectorAll("img[data-fallback]").forEach((img) => {
+      attachYouTubeFallback(img, img.dataset.fallback);
+    });
 
     els.verticalGrid.querySelectorAll("[data-open-vertical-modal]").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -1246,11 +1543,13 @@
     els.modalBadge.textContent = `${item.category || "Video"} · ${item.aspectRatio || (isVertical ? "9:16" : "16:9")}`;
     els.modalTitle.textContent = item.title;
 
+    const viewsText = !isVertical ? getValidViewsText(item) : "";
     const metaRows = [
       item.channelName ? { label: dict.modal.channelLabel, value: item.channelName } : null,
       { label: dict.modal.roleLabel, value: item.role, isCheck: item.role === "CHECK_ROLE" },
       item.duration ? { label: dict.modal.durationLabel, value: item.duration } : null,
       item.displayDate ? { label: dict.modal.dateLabel, value: item.displayDate } : null,
+      viewsText ? { label: dict.modal.viewsLabel || "Views", value: viewsText } : null,
     ].filter(Boolean);
 
     els.modalMeta.innerHTML = metaRows
@@ -1287,7 +1586,32 @@
       `;
     } else {
       const platform = resolveReelPlatform(item);
-      if (platform === "tiktok") {
+      if (item.embedUrl) {
+        mediaHtml = `
+          <div class="embed-vertical-wrap">
+            <div class="embed-9x16">
+              <iframe
+                src="${escapeHtml(item.embedUrl)}?rel=0&autoplay=1"
+                title="${escapeHtml(item.title)}"
+                allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+                allowfullscreen
+                loading="eager"
+                style="position: absolute; inset: 0; width: 100%; height: 100%; min-height: 0; border: 0;"
+              ></iframe>
+            </div>
+          </div>
+        `;
+        if (item.url) {
+          const externalLabel =
+            platform === "tiktok" ? dict.modal.watchTikTok : dict.modal.openInstagram;
+          actionsHtml += `
+            <a class="btn btn-primary" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">
+              <span>${escapeHtml(externalLabel)}</span>
+              ${externalIconSvg(15)}
+            </a>
+          `;
+        }
+      } else if (platform === "tiktok") {
         const useFallbackOnly = isShortTikTokUrl(item.url) || !resolveReelId(item, "tiktok");
         mediaHtml = `
           <div class="embed-vertical-wrap">
@@ -1315,9 +1639,11 @@
           </div>
         `;
         if (item.url) {
+          const externalLabel =
+            platform === "tiktok" ? dict.modal.watchTikTok : dict.modal.openInstagram;
           actionsHtml += `
             <a class="btn btn-primary" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">
-              <span>${escapeHtml(dict.modal.openInstagram)}</span>
+              <span>${escapeHtml(externalLabel)}</span>
               ${externalIconSvg(15)}
             </a>
           `;
@@ -1335,7 +1661,7 @@
     els.modalMedia.innerHTML = mediaHtml;
     els.modalActions.innerHTML = actionsHtml;
 
-    if (isVertical) {
+    if (isVertical && !item.embedUrl) {
       if (resolveReelPlatform(item) === "instagram") {
         processInstagramEmbeds();
       } else {
@@ -1377,6 +1703,7 @@
     updateStaticTranslations();
     renderServices();
     renderAboutFacts();
+    renderHeroSocials();
     renderSocials();
     renderCategoryFilters();
     renderChannelDropdown();
@@ -1473,14 +1800,6 @@
       });
     });
 
-    // Featured video triggers
-    const openFeatured = (trigger) => {
-      const featured = sortedYoutubeVideos.find((v) => v.id === DATA.featuredVideoId);
-      if (featured) openModal(featured, false, trigger);
-    };
-    els.heroWatchBtn.addEventListener("click", () => openFeatured(els.heroWatchBtn));
-    els.heroPreviewCard.addEventListener("click", () => openFeatured(els.heroPreviewCard));
-
     // Channel filter dropdown
     els.channelFilter.addEventListener("change", (event) => {
       activeChannel = event.target.value;
@@ -1558,7 +1877,6 @@
 
   function init() {
     attachYouTubeFallback(els.heroBackdropImg, ytHqDefault(DATA.featuredVideoId));
-    attachYouTubeFallback(els.heroPreviewImg, ytHqDefault(DATA.featuredVideoId));
     initPortraitFallback();
     setLanguage(currentLang);
     bindEvents();

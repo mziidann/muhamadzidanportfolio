@@ -124,8 +124,8 @@
 
       <div class="container hero-grid">
         <div class="hero-content reveal is-visible">
-          <p class="hero-portfolio-title" id="heroPortfolioTitle">Portfolio Muhamad Rusqi Zidan</p>
-          <p class="hero-eyebrow" id="heroEyebrow">Producer, Creative Director, Line Producer, Videographer, Video Editor, Production Assistant, Filmmaker</p>
+          <p class="hero-portfolio-title" id="heroPortfolioTitle">Muhamad Rusqi Zidan</p>
+          <p class="hero-eyebrow" id="heroEyebrow">Producer, Creative Director, Line Producer, Videographer, Video Editor, AI Video Editor, Production Assistant, Filmmaker</p>
 
           <h1 class="hero-headline" id="heroHeadline">
             <span id="heroHeadlineBefore">Visual yang dirancang untuk membangun </span>
@@ -137,23 +137,18 @@
           </p>
 
           <div class="hero-actions">
-            <button type="button" class="btn btn-primary" id="heroWatchBtn">
+            <a
+              href="https://bit.ly/3YMdbcz"
+              class="btn btn-primary"
+              id="heroShowreelLink"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               <span class="btn-play-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
                   <path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.6-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14Z" />
                 </svg>
               </span>
-              <span data-i18n="hero.primaryCta">Tonton Karya Utama</span>
-              <span class="btn-badge" data-i18n="hero.primaryBadge">03:58</span>
-            </button>
-
-            <a
-              href="https://bit.ly/3YMdbcz"
-              class="btn btn-secondary"
-              id="heroShowreelLink"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
               <span data-i18n="hero.secondaryCta">Tonton Showreel</span>
               <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
                 <path d="M14 4h6v6M10 14 20 4M20 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h5" stroke-linecap="round" stroke-linejoin="round" />
@@ -162,37 +157,21 @@
           </div>
         </div>
 
-        <!-- Atmospheric cinematic preview frame on the right (desktop) -->
-        <button
-          type="button"
-          class="hero-preview-card reveal is-visible"
-          id="heroPreviewCard"
-          aria-label="Tonton Red Valley - Marah"
-        >
-          <div class="hero-preview-media">
+        <!-- Profile Portrait Card on the right (desktop) -->
+        <div class="hero-profile-card reveal is-visible" id="heroProfileCard">
+          <div class="hero-profile-media">
             <img
-              id="heroPreviewImg"
-              src="https://i.ytimg.com/vi/uDj3LN-eJfA/maxresdefault.jpg"
-              data-fallback="https://i.ytimg.com/vi/uDj3LN-eJfA/hqdefault.jpg"
-              onerror="if(this.dataset.fallback&&this.src!==this.dataset.fallback){this.src=this.dataset.fallback;}"
-              alt="Red Valley - Marah (Official Music Video)"
+              id="heroProfileImg"
+              src="./assets/Foto%20Profil/IMG_7586.jpg"
+              alt="Muhamad Rusqi Zidan"
               loading="eager"
               decoding="async"
             />
-            <div class="hero-preview-scrim" aria-hidden="true"></div>
-            <span class="hero-preview-play" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
-                <path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.6-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14Z" />
-              </svg>
-            </span>
-            <span class="hero-preview-duration" data-i18n="hero.primaryBadge">03:58</span>
+            <div class="hero-profile-vignette" aria-hidden="true"></div>
           </div>
-          <div class="hero-preview-meta">
-            <span class="hero-preview-tag" data-i18n="hero.featuredTag">Karya Utama</span>
-            <strong class="hero-preview-title" data-i18n="hero.featuredTitle">Red Valley - Marah</strong>
-            <span class="hero-preview-sub" data-i18n="hero.featuredMeta">Official Music Video · 03:58</span>
-          </div>
-        </button>
+        </div>
+
+        <ul class="hero-socials reveal is-visible" id="heroSocials" aria-label="Kontak dan media sosial"></ul>
       </div>
 
       <a href="#work" class="hero-scroll-cue" aria-label="Gulir ke Karya Pilihan" data-i18n-aria="hero.scrollAria">
@@ -314,7 +293,7 @@
           <div class="portrait-frame" id="portraitFrame">
             <img
               id="portraitImg"
-              src="assets/portrait.jpg"
+              src="./assets/Foto%20Profil/IMG_7586.jpg"
               alt="Muhamad Rusqi Zidan"
               onerror="this.parentElement.classList.add('is-fallback')"
             />

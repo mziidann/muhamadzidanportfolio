@@ -12,6 +12,9 @@
  *     https://i.ytimg.com/vi/${id}/maxresdefault.jpg
  *   dengan fallback otomatis ke:
  *     https://i.ytimg.com/vi/${id}/hqdefault.jpg
+ * - Untuk menampilkan badge jumlah views pada video lanskap resmi klien di `youtubeVideos`,
+ *   tambahkan properti opsional `views` atau `viewsDisplay` (mis. `viewsDisplay: "12.4K"`).
+ *   Jika kosong/belum diisi, badge otomatis disembunyikan.
  * - Untuk mengganti kredit role pada 7 video Joaquine Bernessa, cari string
  *   "CHECK_ROLE" lalu ganti dengan peran sebenarnya.
  * - Untuk menambahkan konten vertikal 9:16 (Instagram Reels / TikTok), cukup
@@ -27,13 +30,19 @@ window.PORTFOLIO_DATA = {
     monogram: "MZ",
     name: "Muhamad Rusqi Zidan",
     location: "Tangerang & Jakarta, Indonesia",
-    portrait: "assets/portrait.jpg", // Otomatis fallback ke monogram "MZ" bila file belum tersedia
+    portrait: "./assets/Foto%20Profil/IMG_7586.jpg",
   },
 
   contact: {
     email: "muhamadzidann1@gmail.com",
     showreelUrl: "https://bit.ly/3YMdbcz",
     socials: [
+      {
+        id: "whatsapp",
+        label: "WhatsApp",
+        handle: "0819 1841 3586",
+        url: "https://wa.me/6281918413586",
+      },
       {
         id: "instagram",
         label: "Instagram",
@@ -78,7 +87,7 @@ window.PORTFOLIO_DATA = {
   channels: [
     "All Channels",
     "Wekwek Films",
-    "Prospace | Office Furniture",
+    "Prospace Office Furniture",
     "Widagdo Agro",
     "Red Valley Band",
     "Sineas Merdeka Malang",
@@ -104,14 +113,16 @@ window.PORTFOLIO_DATA = {
       },
 
       hero: {
-        portfolioTitle: "Portfolio Muhamad Rusqi Zidan",
-        eyebrow: "Producer, Creative Director, Line Producer, Videographer, Video Editor, Production Assistant, Filmmaker",
+        portfolioTitle: "Muhamad Rusqi Zidan",
+        eyebrow: "Producer, Creative Director, Line Producer, Videographer, Video Editor, AI Video Editor, Production Assistant, Filmmaker",
         headlineParts: {
           before: "Visual yang dirancang untuk membangun ",
           accent: "kepercayaan audiens.",
         },
         subtitle:
           "Produksi video dan konten komersial, konten YouTube, podcast, video musik, video editing, color grading, dan film pendek",
+        socialsLabel: "Kontak & Media Sosial",
+        emailLabel: "Email",
         primaryCta: "Tonton Karya Utama",
         primaryBadge: "03:58",
         secondaryCta: "Tonton Showreel",
@@ -208,6 +219,7 @@ window.PORTFOLIO_DATA = {
         roleLabel: "Peran",
         durationLabel: "Durasi",
         dateLabel: "Tanggal Rilis",
+        viewsLabel: "Penayangan",
         categoryLabel: "Kategori",
         watchYouTube: "Tonton di YouTube",
         watchTikTok: "Tonton di TikTok",
@@ -240,21 +252,23 @@ window.PORTFOLIO_DATA = {
       },
 
       hero: {
-        portfolioTitle: "Portfolio Muhamad Rusqi Zidan",
-        eyebrow: "Producer, Creative Director, Line Producer, Videographer, Video Editor, Production Assistant, Filmmaker",
+        portfolioTitle: "Muhamad Rusqi Zidan",
+        eyebrow: "Producer, Creative Director, Line Producer, Videographer, Video Editor, AI Video Editor, Production Assistant, Filmmaker",
         headlineParts: {
           before: "Visuals built to earn your ",
           accent: "audience's trust.",
         },
         subtitle:
           "Commercial video and content production, YouTube content, podcasts, music video, video editing, color grading, and short films",
+        socialsLabel: "Contact & Social Profiles",
+        emailLabel: "Email",
         primaryCta: "Watch Featured Video",
         primaryBadge: "03:58",
         secondaryCta: "Watch Showreel",
         featuredTag: "Featured Work",
         featuredTitle: "Red Valley - Marah",
         featuredMeta: "Official Music Video · 03:58",
-        scrollHint: "Scroll to explore work",
+        scrollHint: "Scroll to explore",
         scrollAria: "Scroll to Selected Works",
       },
 
@@ -344,6 +358,7 @@ window.PORTFOLIO_DATA = {
         roleLabel: "Role",
         durationLabel: "Duration",
         dateLabel: "Release Date",
+        viewsLabel: "Views",
         categoryLabel: "Category",
         watchYouTube: "Watch on YouTube",
         watchTikTok: "Watch on TikTok",
@@ -368,7 +383,7 @@ window.PORTFOLIO_DATA = {
     {
       id: "VKYVzXx9CKc",
       title: "4 Pilihan Meja Kerja Personal untuk Kantor Modern | PROSPACE",
-      channelName: "Prospace | Office Furniture",
+      channelName: "Prospace Office Furniture",
       category: "Commercial",
       role: "Videographer & Video Editor",
       aspectRatio: "16:9",
