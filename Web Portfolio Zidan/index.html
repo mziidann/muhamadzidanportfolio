@@ -52,7 +52,12 @@
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
       <a href="#hero" class="brand" aria-label="Portfolio Muhamad Rusqi Zidan">
+        <span class="brand-mobile-dot" aria-hidden="true"></span>
         <span class="brand-text" id="brandWordmark">Portfolio Muhamad Rusqi Zidan</span>
+        <span class="brand-mobile-stack" aria-hidden="true">
+          <span class="brand-mobile-title">MUHAMAD RUSQI ZIDAN</span>
+          <span class="brand-mobile-sub">PORTFOLIO • DIRECTING &amp; PRODUCTION</span>
+        </span>
       </a>
 
       <nav class="desktop-nav" aria-label="Primary navigation">
@@ -70,18 +75,22 @@
         </div>
       </nav>
 
-      <!-- Mobile hamburger button -->
-      <button
-        type="button"
-        class="menu-toggle"
-        id="menuToggle"
-        aria-expanded="false"
-        aria-controls="mobileDrawer"
-        aria-label="Buka menu navigasi"
-      >
-        <span class="menu-bar"></span>
-        <span class="menu-bar"></span>
-      </button>
+      <div class="header-mobile-right">
+        <span class="nav-open-badge" data-i18n="nav.openBadge">OPEN FOR PROJECT</span>
+
+        <!-- Mobile hamburger button -->
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+          aria-label="Buka menu navigasi"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
     </div>
 
     <!-- Mobile slide drawer -->
@@ -126,6 +135,7 @@
         <div class="hero-content reveal is-visible">
           <p class="hero-portfolio-title" id="heroPortfolioTitle">Muhamad Rusqi Zidan</p>
           <p class="hero-eyebrow" id="heroEyebrow">Producer, Creative Director, Line Producer, Videographer, Video Editor, AI Video Editor, Production Assistant, Filmmaker</p>
+          <p class="hero-eyebrow-mobile" data-i18n="hero.mobileEyebrow">PRODUCER • CREATIVE DIRECTOR • FILMMAKER</p>
 
           <h1 class="hero-headline" id="heroHeadline">
             <span id="heroHeadlineBefore">Visual yang dirancang untuk membangun </span>
@@ -135,6 +145,14 @@
           <p class="hero-subtitle" id="heroSubtitle">
             Produksi video dan konten komersial, konten YouTube, podcast, video musik, video editing, color grading, dan film pendek
           </p>
+
+          <ul class="hero-role-tags" aria-label="Production roles">
+            <li>Line Producer</li>
+            <li>Videographer</li>
+            <li>Video Editor</li>
+            <li>AI Video Editor</li>
+            <li>Production Assistant</li>
+          </ul>
 
           <div class="hero-actions">
             <a
@@ -157,7 +175,7 @@
           </div>
         </div>
 
-        <!-- Profile Portrait Card on the right (desktop) -->
+        <!-- Profile Portrait Card on the right (desktop) / top center (mobile) -->
         <div class="hero-profile-card reveal is-visible" id="heroProfileCard">
           <div class="hero-profile-media">
             <img
@@ -168,6 +186,7 @@
               decoding="async"
             />
             <div class="hero-profile-vignette" aria-hidden="true"></div>
+            <span class="hero-profile-pill" data-i18n="hero.locationBadge">Based in Indonesia • Filmmaker &amp; Producer</span>
           </div>
         </div>
 
@@ -177,6 +196,9 @@
       <a href="#work" class="hero-scroll-cue" aria-label="Gulir ke Karya Pilihan" data-i18n-aria="hero.scrollAria">
         <span data-i18n="hero.scrollHint">Gulir untuk melihat karya</span>
         <span class="scroll-line" aria-hidden="true"></span>
+        <svg class="scroll-arrow-mobile" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M12 5v14M6 13l6 6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
       </a>
     </section>
 
@@ -283,12 +305,24 @@
             </svg>
           </a>
         </div>
+
+        <a href="#contact" class="btn btn-primary services-mobile-cta reveal">
+          <span data-i18n="services.mobileCta">Diskusikan Proyek Anda</span>
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+            <path d="M7 17 17 7M9 7h8v8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
       </div>
     </section>
 
     <!-- ===================== ABOUT SECTION ===================== -->
     <section class="section about-section" id="about" aria-labelledby="aboutHeading">
       <div class="container about-grid">
+        <div class="about-mobile-header reveal">
+          <p class="section-eyebrow" data-i18n="about.eyebrow">Profil</p>
+          <h2 class="section-heading" data-i18n="about.heading">Tentang Saya</h2>
+        </div>
+
         <div class="about-portrait-col reveal">
           <div class="portrait-frame" id="portraitFrame">
             <img
@@ -354,11 +388,16 @@
               </a>
 
               <button type="button" class="btn-copy-email" id="copyEmailBtn" aria-label="Salin Email">
+                <svg class="copy-email-mobile-mail" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <path d="m3 7 9 6 9-6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span class="copy-email-address">muhamadzidann1@gmail.com</span>
                 <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
                   <rect x="9" y="9" width="13" height="13" rx="2" />
                   <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" stroke-linecap="round" />
                 </svg>
-                <span data-i18n="contact.copyEmail">Salin Email</span>
+                <span class="copy-email-label" data-i18n="contact.copyEmail">Salin Email</span>
               </button>
             </div>
           </div>

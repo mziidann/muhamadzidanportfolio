@@ -1187,17 +1187,22 @@
 
   function renderSocials() {
     els.contactSocials.innerHTML = DATA.contact.socials
-      .map(
-        (social) => `
-        <li>
+      .map((social) => {
+        const displayLabel =
+          social.id === "canva" ? "Canva Portfolio" : social.label;
+        const displayHandle =
+          social.id === "linkedin" ? "muhamadzidan" : social.handle;
+        return `
+        <li data-social-id="${escapeHtml(social.id)}">
           <a class="social-link" href="${escapeHtml(social.url)}" target="_blank" rel="noopener noreferrer">
-            <span class="social-link-label">${escapeHtml(social.label)}</span>
-            <span class="social-link-handle">${escapeHtml(social.handle)}</span>
+            <span class="social-link-icon" aria-hidden="true">${socialIconSvg(social.id, 18)}</span>
+            <span class="social-link-label">${escapeHtml(displayLabel)}</span>
+            <span class="social-link-handle">${escapeHtml(displayHandle)}</span>
             ${externalIconSvg(13)}
           </a>
         </li>
-      `
-      )
+      `;
+      })
       .join("");
   }
 

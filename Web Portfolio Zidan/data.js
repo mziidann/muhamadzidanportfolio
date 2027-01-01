@@ -107,6 +107,7 @@ window.PORTFOLIO_DATA = {
         services: "Layanan",
         about: "Tentang",
         contact: "Kontak",
+        openBadge: "OPEN FOR PROJECT",
         menuOpen: "Buka menu navigasi",
         menuClose: "Tutup menu navigasi",
         langToggleLabel: "Pilih bahasa",
@@ -115,6 +116,8 @@ window.PORTFOLIO_DATA = {
       hero: {
         portfolioTitle: "Muhamad Rusqi Zidan",
         eyebrow: "Producer, Creative Director, Line Producer, Videographer, Video Editor, AI Video Editor, Production Assistant, Filmmaker",
+        mobileEyebrow: "PRODUCER • CREATIVE DIRECTOR • FILMMAKER",
+        locationBadge: "Based in Indonesia • Filmmaker & Producer",
         headlineParts: {
           before: "Visual yang dirancang untuk membangun ",
           accent: "kepercayaan audiens.",
@@ -166,6 +169,7 @@ window.PORTFOLIO_DATA = {
         closingLine:
           "Setiap proyek punya kebutuhan yang berbeda. Kirimkan gambaran singkatmu melalui email untuk berdiskusi dan mendapatkan penawaran yang sesuai.",
         closingCta: "Hubungi via email",
+        mobileCta: "Diskusikan Proyek Anda",
         items: [
           {
             number: "01",
@@ -197,7 +201,7 @@ window.PORTFOLIO_DATA = {
         facts: [
           { label: "Basis", value: "Tangerang & Jakarta" },
           { label: "Fokus", value: "Komersial, YouTube & Film" },
-          { label: "Latar Belakang", value: "S.I.Kom. Broadcasting, Unmer Malang" },
+          { label: "Pendidikan", value: "S.I.Kom. Broadcasting, Unmer Malang" },
         ],
       },
 
@@ -246,6 +250,7 @@ window.PORTFOLIO_DATA = {
         services: "Services",
         about: "About",
         contact: "Contact",
+        openBadge: "OPEN FOR PROJECT",
         menuOpen: "Open navigation menu",
         menuClose: "Close navigation menu",
         langToggleLabel: "Select language",
@@ -254,6 +259,8 @@ window.PORTFOLIO_DATA = {
       hero: {
         portfolioTitle: "Muhamad Rusqi Zidan",
         eyebrow: "Producer, Creative Director, Line Producer, Videographer, Video Editor, AI Video Editor, Production Assistant, Filmmaker",
+        mobileEyebrow: "PRODUCER • CREATIVE DIRECTOR • FILMMAKER",
+        locationBadge: "Based in Indonesia • Filmmaker & Producer",
         headlineParts: {
           before: "Visuals built to earn your ",
           accent: "audience's trust.",
@@ -305,6 +312,7 @@ window.PORTFOLIO_DATA = {
         closingLine:
           "Every project has a different scope. Send a brief overview via email to discuss your goals and timeline.",
         closingCta: "Get in touch via email",
+        mobileCta: "Discuss Your Project",
         items: [
           {
             number: "01",
