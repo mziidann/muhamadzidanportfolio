@@ -269,9 +269,9 @@ dd {
   top: 0;
   left: 0;
   right: 0;
-  z-index: 100;
+  z-index: 150;
   height: var(--header-h);
-  overflow-x: clip;
+  overflow: visible;
   border-bottom: 1px solid transparent;
   transition: background-color var(--t-med), border-color var(--t-med), backdrop-filter var(--t-med);
 }
@@ -285,6 +285,8 @@ dd {
 }
 
 .header-inner {
+  position: relative;
+  z-index: 160;
   height: 100%;
   display: flex;
   align-items: center;
@@ -413,6 +415,8 @@ dd {
 }
 
 .menu-toggle {
+  position: relative;
+  z-index: 165;
   display: none;
   flex-direction: column;
   justify-content: center;
@@ -424,6 +428,8 @@ dd {
   border: 1px solid var(--border-strong);
   background-color: rgba(20, 20, 24, 0.78);
   flex-shrink: 0;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
   transition: border-color var(--t-fast), background-color var(--t-fast);
 }
 
@@ -436,6 +442,7 @@ dd {
   height: 1.5px;
   background-color: var(--text);
   border-radius: 2px;
+  pointer-events: none;
   transition: transform var(--t-fast), opacity var(--t-fast);
 }
 
@@ -447,16 +454,44 @@ dd {
   transform: translateY(-3.75px) rotate(-45deg);
 }
 
-/* Mobile Drawer — solid opaque dark surface so underlying copy never bleeds through */
+/* Mobile Drawer Backdrop & Slide Drawer — solid opaque dark surface so underlying copy never bleeds through */
+.mobile-drawer-backdrop {
+  display: none;
+  position: fixed;
+  top: var(--header-h);
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 140;
+  background-color: rgba(5, 5, 8, 0.72);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  touch-action: manipulation;
+}
+
+.mobile-drawer-backdrop.is-open {
+  display: block;
+}
+
+.mobile-drawer-backdrop[hidden] {
+  display: none;
+}
+
 .mobile-drawer {
+  display: none;
   position: absolute;
   top: var(--header-h);
   left: 0;
   right: 0;
+  z-index: 155;
   background-color: #0B0B0F;
   border-bottom: 1px solid var(--border-strong);
   box-shadow: 0 28px 60px rgba(0, 0, 0, 0.78);
   animation: drawerSlide 220ms var(--ease-out);
+}
+
+.mobile-drawer.is-open {
+  display: block;
 }
 
 .mobile-drawer[hidden] {

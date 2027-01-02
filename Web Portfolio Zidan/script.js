@@ -986,12 +986,14 @@
   let openItem = null; // { item, isVertical }
   let lastFocusedEl = null;
   let toastTimer = null;
+  let lastViewportWidth = window.innerWidth;
 
   // Cached DOM references
   const els = {
     siteHeader: document.getElementById("siteHeader"),
     menuToggle: document.getElementById("menuToggle"),
     mobileDrawer: document.getElementById("mobileDrawer"),
+    mobileDrawerBackdrop: document.getElementById("mobileDrawerBackdrop"),
     brandWordmark: document.getElementById("brandWordmark"),
     metaDesc: document.querySelector('meta[name="description"]'),
 
@@ -2151,11 +2153,17 @@
      -------------------------------------------------------------------------- */
 
   function setDrawerOpen(isOpen) {
-    els.menuToggle.setAttribute("aria-expanded", String(isOpen));
-    els.menuToggle.setAttribute("aria-label", isOpen ? t().nav.menuClose : t().nav.menuOpen);
-    els.mobileDrawer.hidden = !isOpen;
-    els.siteHeader.classList.toggle("is-open", isOpen);
-    document.body.classList.toggle("drawer-open", isOpen);
+    const nextOpen = Boolean(isOpen);
+    els.menuToggle.setAttribute("aria-expanded", String(nextOpen));
+    els.menuToggle.setAttribute("aria-label", nextOpen ? t().nav.menuClose : t().nav.menuOpen);
+    els.mobileDrawer.hidden = !nextOpen;
+    els.mobileDrawer.classList.toggle("is-open", nextOpen);
+    if (els.mobileDrawerBackdrop) {
+      els.mobileDrawerBackdrop.hidden = !nextOpen;
+      els.mobileDrawerBackdrop.classList.toggle("is-open", nextOpen);
+    }
+    els.siteHeader.classList.toggle("is-open", nextOpen);
+    document.body.classList.toggle("drawer-open", nextOpen);
   }
 
   function handleScroll() {
@@ -2247,16 +2255,39 @@
       renderWorks();
     });
 
-    // Mobile drawer
-    els.menuToggle.addEventListener("click", () => {
+    // Mobile drawer (pure click toggle; ignore vertical-only mobile viewport height changes)
+    els.menuToggle.addEventListener("click", (event) => {
+      event.stopPropagation();
       const expanded = els.menuToggle.getAttribute("aria-expanded") === "true";
       setDrawerOpen(!expanded);
     });
     els.mobileDrawer.querySelectorAll("a").forEach((link) => {
       link.addEventListener("click", () => setDrawerOpen(false));
     });
+    if (els.mobileDrawerBackdrop) {
+      els.mobileDrawerBackdrop.addEventListener("click", (event) => {
+        event.stopPropagation();
+        setDrawerOpen(false);
+      });
+    }
+    document.addEventListener("click", (event) => {
+      if (els.menuToggle.getAttribute("aria-expanded") !== "true") return;
+      const target = event.target;
+      if (!(target instanceof Node)) return;
+      if (
+        els.mobileDrawer.contains(target) ||
+        els.menuToggle.contains(target) ||
+        (typeof target.closest === "function" && target.closest("#menuToggle"))
+      ) {
+        return;
+      }
+      setDrawerOpen(false);
+    });
     window.addEventListener("resize", () => {
-      if (window.innerWidth > 768 && els.menuToggle.getAttribute("aria-expanded") === "true") {
+      const currentWidth = window.innerWidth;
+      if (currentWidth === lastViewportWidth) return;
+      lastViewportWidth = currentWidth;
+      if (currentWidth > 767 && els.menuToggle.getAttribute("aria-expanded") === "true") {
         setDrawerOpen(false);
       }
     });
