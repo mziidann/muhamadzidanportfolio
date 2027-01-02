@@ -544,6 +544,416 @@
       thumbnail: "https://i.ytimg.com/vi/fHoEIFVgIhM/maxresdefault.jpg",
       fallbackThumbnail: "https://i.ytimg.com/vi/fHoEIFVgIhM/hqdefault.jpg",
     },
+    {
+      id: "WY_zqX6c2UU",
+      title: "Visit PT TSING Office: Renovation & Furniture by Prospace (Mandarin) | Silvia He (Prospace) Content",
+      platform: "vertical",
+      platformLabel: "Reels",
+      orientation: "vertical",
+      aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Videographer & Video Editor",
+      sortDate: "2026-12-15",
+      displayDate: "December 15, 2026",
+      embedUrl: "https://www.youtube.com/embed/WY_zqX6c2UU",
+      url: "",
+      thumbnail: "https://i.ytimg.com/vi/WY_zqX6c2UU/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/WY_zqX6c2UU/hqdefault.jpg",
+    },
+    {
+      id: "ZE9xtgMX7MY",
+      title: "Management Trainee at PT Starlead Technology Indonesia | Silvia He (Prospace) Instagram Content",
+      platform: "instagram",
+      orientation: "vertical",
+      aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Videographer & Video Editor",
+      sortDate: "2026-10-01",
+      displayDate: "October 2026",
+      embedUrl: "https://www.youtube.com/embed/ZE9xtgMX7MY",
+      url: "https://www.instagram.com/p/DetyHCJk9mx/",
+      thumbnail: "https://i.ytimg.com/vi/ZE9xtgMX7MY/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/ZE9xtgMX7MY/hqdefault.jpg",
+    },
+    {
+      id: "y4XRIIt9Fmw",
+      title: "Visiting HOMEDEC EXPO 2026 | Silvia He (Prospace) Instagram Content",
+      platform: "instagram",
+      orientation: "vertical",
+      aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Videographer & Video Editor",
+      sortDate: "2026-10-01",
+      displayDate: "October 2026",
+      embedUrl: "https://www.youtube.com/embed/y4XRIIt9Fmw",
+      url: "https://www.instagram.com/p/DfGpeA6zU31/",
+      thumbnail: "https://i.ytimg.com/vi/y4XRIIt9Fmw/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/y4XRIIt9Fmw/hqdefault.jpg",
+    },
+    {
+      id: "_7jQlDr8qRk",
+      title: "BTS Ms. Silvia Playing Golf in PIK (Mandarin) | Silvia He (Prospace) Content",
+      platform: "vertical",
+      platformLabel: "Reels",
+      orientation: "vertical",
+      aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Videographer & Video Editor",
+      sortDate: "2026-10-01",
+      displayDate: "October 2026",
+      embedUrl: "https://www.youtube.com/embed/_7jQlDr8qRk",
+      url: "",
+      thumbnail: "https://i.ytimg.com/vi/_7jQlDr8qRk/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/_7jQlDr8qRk/hqdefault.jpg",
+    },
+    {
+      id: "JFp2yNgDmJc",
+      title: "Teaser Live with CEO: Mega Sale 9.9 | Prospace & Silvia He Instagram Content",
+      platform: "instagram",
+      orientation: "vertical",
+      aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Videographer & Video Editor",
+      sortDate: "2026-09-01",
+      displayDate: "September 2026",
+      embedUrl: "https://www.youtube.com/embed/JFp2yNgDmJc",
+      url: "https://www.instagram.com/p/Dc6Bbz1lGbr/",
+      thumbnail: "https://i.ytimg.com/vi/JFp2yNgDmJc/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/JFp2yNgDmJc/hqdefault.jpg",
+    },
+    {
+      id: "LKb4B26sRgo",
+      title: "New Prospace Showroom Construction Update 2 (Mandarin) | Silvia He (Prospace) Content",
+      platform: "vertical",
+      platformLabel: "Reels",
+      orientation: "vertical",
+      aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Videographer & Video Editor",
+      sortDate: "2026-09-01",
+      displayDate: "September 2026",
+      embedUrl: "https://www.youtube.com/embed/LKb4B26sRgo",
+      url: "",
+      thumbnail: "https://i.ytimg.com/vi/LKb4B26sRgo/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/LKb4B26sRgo/hqdefault.jpg",
+    },
+    {
+      id: "XmgZrMU5W88",
+      title: "Ms. Silvia at Starlead Group Anniversary 2026 | Silvia He (Prospace) Instagram Content",
+      platform: "instagram",
+      orientation: "vertical",
+      aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Videographer & Video Editor",
+      sortDate: "2026-08-01",
+      displayDate: "August 2026",
+      embedUrl: "https://www.youtube.com/embed/XmgZrMU5W88",
+      url: "https://www.instagram.com/p/DeJke13TV-g/",
+      thumbnail: "https://i.ytimg.com/vi/XmgZrMU5W88/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/XmgZrMU5W88/hqdefault.jpg",
+    },
+    {
+      id: "Om6iHe-cEHM",
+      title: "Teaser Live with CEO: August Payday | Prospace & Silvia He Instagram Content",
+      platform: "instagram",
+      orientation: "vertical",
+      aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Videographer & Video Editor",
+      sortDate: "2026-08-01",
+      displayDate: "August 2026",
+      embedUrl: "https://www.youtube.com/embed/Om6iHe-cEHM",
+      url: "https://www.instagram.com/p/DcV-OLfD_ZV/",
+      thumbnail: "https://i.ytimg.com/vi/Om6iHe-cEHM/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/Om6iHe-cEHM/hqdefault.jpg",
+    },
+    {
+      id: "HCXsaFuYFyQ",
+      title: "New Prospace Showroom Construction Update (Mandarin) | Silvia He (Prospace) Content",
+      platform: "vertical",
+      platformLabel: "Reels",
+      orientation: "vertical",
+      aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Videographer & Video Editor",
+      sortDate: "2026-08-01",
+      displayDate: "August 2026",
+      embedUrl: "https://www.youtube.com/embed/HCXsaFuYFyQ",
+      url: "",
+      thumbnail: "https://i.ytimg.com/vi/HCXsaFuYFyQ/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/HCXsaFuYFyQ/hqdefault.jpg",
+    },
+    {
+      id: "wi_ph3t1ux8",
+      title: "BTS Meeting with LR Creative Agency | Silvia He (Prospace) TikTok Content",
+      platform: "tiktok",
+      orientation: "vertical",
+      aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Videographer & Video Editor",
+      sortDate: "2026-07-28",
+      displayDate: "July 28, 2026",
+      embedUrl: "https://www.youtube.com/embed/wi_ph3t1ux8",
+      url: "https://www.tiktok.com/@silviastarlead.id",
+      thumbnail: "https://i.ytimg.com/vi/wi_ph3t1ux8/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/wi_ph3t1ux8/hqdefault.jpg",
+    },
+    {
+      id: "P6wifyvMwsk",
+      title: "BTS Live Double Date with CEO of Prospace Indonesia | Silvia He (Prospace) Instagram Content",
+      platform: "instagram",
+      orientation: "vertical",
+      aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Videographer & Video Editor",
+      sortDate: "2026-07-07",
+      displayDate: "July 7, 2026",
+      embedUrl: "https://www.youtube.com/embed/P6wifyvMwsk",
+      url: "https://www.instagram.com/p/Da1t5EQhLiZ/",
+      thumbnail: "https://i.ytimg.com/vi/P6wifyvMwsk/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/P6wifyvMwsk/hqdefault.jpg",
+    },
+    {
+      id: "CoWwLJQwIR0",
+      title: "BTS Live Payday with CEO of Prospace Indonesia | Silvia He (Prospace) TikTok Content",
+      platform: "instagram",
+      orientation: "vertical",
+      aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Videographer & Video Editor",
+      sortDate: "2026-07-01",
+      displayDate: "July 1, 2026",
+      embedUrl: "https://www.youtube.com/embed/CoWwLJQwIR0",
+      url: "https://www.instagram.com/p/DaQEM75zDPW",
+      thumbnail: "https://i.ytimg.com/vi/CoWwLJQwIR0/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/CoWwLJQwIR0/hqdefault.jpg",
+    },
+    {
+      id: "gD0XM3FIb0g",
+      title: "Ivan Gunawan Podcast Featuring Prospace Products | Prospace Official Instagram Content",
+      platform: "instagram",
+      orientation: "vertical",
+      aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Videographer & Video Editor",
+      sortDate: "2026-07-01",
+      displayDate: "July 2026",
+      embedUrl: "https://www.youtube.com/embed/gD0XM3FIb0g",
+      url: "https://www.instagram.com/prospaceofficial_",
+      thumbnail: "https://i.ytimg.com/vi/gD0XM3FIb0g/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/gD0XM3FIb0g/hqdefault.jpg",
+    },
+    {
+      id: "E0BPeAJNUF4",
+      title: "Talking Head Content (Mandarin) | Silvia He (Prospace) Content",
+      platform: "vertical",
+      platformLabel: "Reels",
+      orientation: "vertical",
+      aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Videographer & Video Editor",
+      sortDate: "2026-07-01",
+      displayDate: "July 2026",
+      embedUrl: "https://www.youtube.com/embed/E0BPeAJNUF4",
+      url: "",
+      thumbnail: "https://i.ytimg.com/vi/E0BPeAJNUF4/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/E0BPeAJNUF4/hqdefault.jpg",
+    },
+    {
+      id: "Fr_zghfHQ-E",
+      title: "Office Feng Shui Mistakes to Avoid in Indonesia (Mandarin) | Silvia He (Prospace) Content",
+      platform: "vertical",
+      platformLabel: "Reels",
+      orientation: "vertical",
+      aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Videographer & Video Editor",
+      sortDate: "2026-07-01",
+      displayDate: "July 2026",
+      embedUrl: "https://www.youtube.com/embed/Fr_zghfHQ-E",
+      url: "",
+      thumbnail: "https://i.ytimg.com/vi/Fr_zghfHQ-E/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/Fr_zghfHQ-E/hqdefault.jpg",
+    },
+    {
+      id: "jx26sl-M1l8",
+      title: "Prospace at Courts Harapan Indah | Prospace Official Instagram Content",
+      platform: "instagram",
+      orientation: "vertical",
+      aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Videographer & Video Editor",
+      sortDate: "2026-06-06",
+      displayDate: "June 6, 2026",
+      embedUrl: "https://www.youtube.com/embed/jx26sl-M1l8",
+      url: "https://www.instagram.com/reels/DZPYV5ChrX9/",
+      thumbnail: "https://i.ytimg.com/vi/jx26sl-M1l8/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/jx26sl-M1l8/hqdefault.jpg",
+    },
+    {
+      id: "YYIrRpafQCo",
+      title: "Visiting Goday Office: Renovation & Furniture by Prospace | Silvia He (Prospace) Instagram Content",
+      platform: "instagram",
+      orientation: "vertical",
+      aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Videographer & Video Editor",
+      sortDate: "2026-06-02",
+      displayDate: "June 2, 2026",
+      embedUrl: "https://www.youtube.com/embed/YYIrRpafQCo",
+      url: "https://www.instagram.com/p/DZFfVcbExDu/?img_index=2",
+      thumbnail: "https://i.ytimg.com/vi/YYIrRpafQCo/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/YYIrRpafQCo/hqdefault.jpg",
+    },
+    {
+      id: "Z27ljd8WPbw",
+      title: "Talking Head Content (Mandarin) | Silvia He (Prospace) Content",
+      platform: "vertical",
+      platformLabel: "Reels",
+      orientation: "vertical",
+      aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Videographer & Video Editor",
+      sortDate: "2026-06-01",
+      displayDate: "June 2026",
+      embedUrl: "https://www.youtube.com/embed/Z27ljd8WPbw",
+      url: "",
+      thumbnail: "https://i.ytimg.com/vi/Z27ljd8WPbw/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/Z27ljd8WPbw/hqdefault.jpg",
+    },
+    {
+      id: "vBnMZ7Qsnlc",
+      title: "BTS Content Shooting with CEO of Wintom (Mandarin) | Silvia He (Prospace) Content",
+      platform: "vertical",
+      platformLabel: "Reels",
+      orientation: "vertical",
+      aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Videographer & Video Editor",
+      sortDate: "2026-06-01",
+      displayDate: "June 2026",
+      embedUrl: "https://www.youtube.com/embed/vBnMZ7Qsnlc",
+      url: "",
+      thumbnail: "https://i.ytimg.com/vi/vBnMZ7Qsnlc/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/vBnMZ7Qsnlc/hqdefault.jpg",
+    },
+    {
+      id: "Cxu0UKhoMEw",
+      title: "BTS Shooting @Ahquote | Silvia He (Prospace) TikTok Content",
+      platform: "tiktok",
+      orientation: "vertical",
+      aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Videographer & Video Editor",
+      sortDate: "2026-05-22",
+      displayDate: "May 22, 2026",
+      embedUrl: "https://www.youtube.com/embed/Cxu0UKhoMEw",
+      url: "https://www.tiktok.com/@silviastarlead.id",
+      thumbnail: "https://i.ytimg.com/vi/Cxu0UKhoMEw/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/Cxu0UKhoMEw/hqdefault.jpg",
+    },
+    {
+      id: "ipwyR8QyYdU",
+      title: "BTS Shooting Agency | Silvia He (Prospace) TikTok Content",
+      platform: "tiktok",
+      orientation: "vertical",
+      aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Videographer & Video Editor",
+      sortDate: "2026-05-01",
+      displayDate: "May 2026",
+      embedUrl: "https://www.youtube.com/embed/ipwyR8QyYdU",
+      url: "https://www.tiktok.com/@silviastarlead.id/video/7644942413345131796",
+      thumbnail: "https://i.ytimg.com/vi/ipwyR8QyYdU/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/ipwyR8QyYdU/hqdefault.jpg",
+    },
+    {
+      id: "5cJUyphn9eI",
+      title: "Visiting TikTok Affiliate Matchmaking 2026 | Silvia He (Prospace) TikTok Content",
+      platform: "tiktok",
+      orientation: "vertical",
+      aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Videographer & Video Editor",
+      sortDate: "2026-05-01",
+      displayDate: "May 2026",
+      embedUrl: "https://www.youtube.com/embed/5cJUyphn9eI",
+      url: "https://www.tiktok.com/@silviastarlead.id/video/7643816208852143380",
+      thumbnail: "https://i.ytimg.com/vi/5cJUyphn9eI/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/5cJUyphn9eI/hqdefault.jpg",
+    },
+    {
+      id: "IbjPSA4ltn0",
+      title: "Visiting Aura Textile: Renovation & Furniture by Prospace (Mandarin) | Silvia He (Prospace) Instagram Content",
+      platform: "vertical",
+      platformLabel: "Reels",
+      orientation: "vertical",
+      aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Videographer & Video Editor",
+      sortDate: "2026-05-01",
+      displayDate: "May 2026",
+      embedUrl: "https://www.youtube.com/embed/IbjPSA4ltn0",
+      url: "",
+      thumbnail: "https://i.ytimg.com/vi/IbjPSA4ltn0/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/IbjPSA4ltn0/hqdefault.jpg",
+    },
+    {
+      id: "XD5atcLxDZc",
+      title: "BTS Shooting JKT GO | Silvia He (Prospace) Instagram Content",
+      platform: "instagram",
+      orientation: "vertical",
+      aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Videographer & Video Editor",
+      sortDate: "2026-04-29",
+      displayDate: "April 29, 2026",
+      embedUrl: "https://www.youtube.com/embed/XD5atcLxDZc",
+      url: "https://www.instagram.com/p/DYgQdV5zIOH/",
+      thumbnail: "https://i.ytimg.com/vi/XD5atcLxDZc/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/XD5atcLxDZc/hqdefault.jpg",
+    },
+    {
+      id: "eU7C9eTk_MM",
+      title: "Visiting PT Starlead Technology Indonesia Warehouse (Mandarin) | Silvia He (Prospace) Content",
+      platform: "vertical",
+      platformLabel: "Reels",
+      orientation: "vertical",
+      aspectRatio: "9:16",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Videographer & Video Editor",
+      sortDate: "2026-04-01",
+      displayDate: "April 2026",
+      embedUrl: "https://www.youtube.com/embed/eU7C9eTk_MM",
+      url: "",
+      thumbnail: "https://i.ytimg.com/vi/eU7C9eTk_MM/maxresdefault.jpg",
+      fallbackThumbnail: "https://i.ytimg.com/vi/eU7C9eTk_MM/hqdefault.jpg",
+    },
   ];
 
   // Sort strictly newest-to-oldest using sortDate (stable tie-breaking preserves array order)
@@ -713,10 +1123,13 @@
 
   function resolveReelPlatform(reel) {
     const raw = String(reel.platform || "").toLowerCase();
-    if (raw === "instagram" || raw === "tiktok") return raw;
-    return String(reel.url || "").toLowerCase().includes("instagram.com")
-      ? "instagram"
-      : "tiktok";
+    if (raw === "instagram" || raw === "tiktok" || raw === "vertical" || raw === "reels") {
+      return raw;
+    }
+    const url = String(reel.url || "").toLowerCase();
+    if (url.includes("instagram.com")) return "instagram";
+    if (url.includes("tiktok.com")) return "tiktok";
+    return "vertical";
   }
 
   function resolveReelId(reel, platform) {
@@ -1279,6 +1692,10 @@
     const viewsBadgeHtml = viewsText
       ? `<span class="card-views-badge">${eyeIconSvg(12)}<span>${escapeHtml(viewsText)}</span></span>`
       : "";
+    const durationHtml = video.duration
+      ? `<span class="card-duration">${escapeHtml(video.duration)}</span>`
+      : "";
+    const durationAria = video.duration ? ` (${escapeHtml(video.duration)})` : "";
 
     return `
       <button
@@ -1286,7 +1703,7 @@
         class="project-card"
         style="animation-delay: ${Math.min(index, 12) * 32}ms"
         data-yt-id="${escapeHtml(video.id)}"
-        aria-label="${escapeHtml(video.title)} — ${escapeHtml(video.channelName)} (${escapeHtml(video.duration)})"
+        aria-label="${escapeHtml(video.title)} — ${escapeHtml(video.channelName)}${durationAria}"
       >
         <div class="card-media-16x9">
           <img
@@ -1300,7 +1717,7 @@
           <div class="card-media-scrim" aria-hidden="true"></div>
           <span class="card-pill">${escapeHtml(video.category)}</span>
           <span class="card-play-badge" aria-hidden="true">${playIconSvg(18)}</span>
-          <span class="card-duration">${escapeHtml(video.duration)}</span>
+          ${durationHtml}
         </div>
 
         <div class="card-body">
@@ -1329,7 +1746,12 @@
 
     if (isInstagram || hasCustomEmbed) {
       const coverSrc = reel.thumbnail || INSTAGRAM_LOCAL_COVER;
-      const platformBadgeLabel = isInstagram ? "Instagram" : "TikTok";
+      const platformBadgeLabel =
+        platform === "instagram"
+          ? "Instagram"
+          : platform === "tiktok"
+            ? "TikTok"
+            : reel.platformLabel || "Reels";
       const fallbackAttr = reel.fallbackThumbnail
         ? ` data-fallback="${escapeHtml(reel.fallbackThumbnail)}" onerror="if(this.dataset.fallback&&this.src!==this.dataset.fallback){this.src=this.dataset.fallback;}"`
         : "";
@@ -1572,10 +1994,13 @@
     let actionsHtml = "";
 
     if (!isVertical) {
+      const landscapeSrc = item.embedUrl
+        ? `${item.embedUrl}?rel=0&autoplay=1`
+        : `https://www.youtube-nocookie.com/embed/${encodeURIComponent(item.id)}?rel=0&autoplay=1`;
       mediaHtml = `
         <div class="embed-16x9">
           <iframe
-            src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(item.id)}?rel=0&autoplay=1"
+            src="${escapeHtml(landscapeSrc)}"
             title="${escapeHtml(item.title)}"
             allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
             allowfullscreen
@@ -1583,12 +2008,14 @@
           ></iframe>
         </div>
       `;
-      actionsHtml += `
-        <a class="btn btn-primary" href="${escapeHtml(item.youtubeUrl)}" target="_blank" rel="noopener noreferrer">
-          <span>${escapeHtml(dict.modal.watchYouTube)}</span>
-          ${externalIconSvg(15)}
-        </a>
-      `;
+      if (item.youtubeUrl) {
+        actionsHtml += `
+          <a class="btn btn-primary" href="${escapeHtml(item.youtubeUrl)}" target="_blank" rel="noopener noreferrer">
+            <span>${escapeHtml(dict.modal.watchYouTube)}</span>
+            ${externalIconSvg(15)}
+          </a>
+        `;
+      }
     } else {
       const platform = resolveReelPlatform(item);
       if (item.embedUrl) {

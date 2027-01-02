@@ -385,9 +385,33 @@ window.PORTFOLIO_DATA = {
   },
 
   /**
-   * 24 VIDEO YOUTUBE TERVERIFIKASI (DIURUTKAN DARI TERBARU KE TERLAMA BY sortDate)
+   * 27 VIDEO YOUTUBE LANSKAP (DIURUTKAN DARI TERBARU KE TERLAMA BY sortDate)
    */
   youtubeVideos: [
+    {
+      id: "ZxP214jJXnE",
+      title: "Showroom Introduction Video | Prospace Office Furniture Display Asset",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Videographer & Video Editor",
+      aspectRatio: "16:9",
+      sortDate: "2026-11-01",
+      displayDate: "November 2026",
+      embedUrl: "https://www.youtube.com/embed/ZxP214jJXnE",
+      isUnlisted: true,
+    },
+    {
+      id: "yc5cxNF-xCk",
+      title: "AI Discussion Podcast with Mr. John (Mandarin) | Silvia He (Prospace) Content",
+      channelName: "Prospace Office Furniture",
+      category: "Podcast & YouTube",
+      role: "Videographer & Video Editor",
+      aspectRatio: "16:9",
+      sortDate: "2026-11-01",
+      displayDate: "November 2026",
+      embedUrl: "https://www.youtube.com/embed/yc5cxNF-xCk",
+      isUnlisted: true,
+    },
     {
       id: "VKYVzXx9CKc",
       title: "4 Pilihan Meja Kerja Personal untuk Kantor Modern | PROSPACE",
@@ -399,6 +423,18 @@ window.PORTFOLIO_DATA = {
       sortDate: "2026-10-09",
       displayDate: "Oct 2026",
       youtubeUrl: "https://www.youtube.com/watch?v=VKYVzXx9CKc",
+    },
+    {
+      id: "8p8-K0PFWnI",
+      title: "PT Starlead Technology Indonesia Documentary 2026 | Long Form Documentary",
+      channelName: "Prospace Office Furniture",
+      category: "Commercial",
+      role: "Creative Director, Videographer & Video Editor",
+      aspectRatio: "16:9",
+      sortDate: "2026-08-01",
+      displayDate: "August 2026",
+      embedUrl: "https://www.youtube.com/embed/8p8-K0PFWnI",
+      isUnlisted: true,
     },
     {
       id: "X3aeKF0-IiA",
